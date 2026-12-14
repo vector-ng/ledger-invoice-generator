@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://verledger.com/sitemap.xml
+Sitemap: https://vector-ng.github.io/ledger-invoice-generator/sitemap.xml

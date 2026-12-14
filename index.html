@@ -705,7 +705,8 @@
 
       .top-bar,
       .editor-pane,
-      .view-toggle {
+      .view-toggle,
+      .utility-meta-bar {
         display: none !important;
       }
 
@@ -845,6 +846,16 @@
               <option value="AUD" data-symbol="A$">AUD (A$)</option>
               <option value="JPY" data-symbol="¥">JPY (¥)</option>
               <option value="CHF" data-symbol="CHF ">CHF (CHF)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="locale-select">Number Format</label>
+            <select id="locale-select">
+              <option value="en-US">English (US)</option>
+              <option value="tr-TR">Türkçe</option>
+              <option value="de-DE">Deutsch</option>
+              <option value="fr-FR">Français</option>
+              <option value="es-ES">Español</option>
             </select>
           </div>
           <div class="form-group">
@@ -1179,6 +1190,7 @@
       date: new Date().toISOString().split('T')[0],
       due: new Date(Date.now() + 14 * 86400000).toISOString().split('T')[0],
       currency: "USD",
+      locale: "en-US",
       stamp: "none",
       logo: "",
       fromName: "Apex Design & Engineering",
@@ -1213,7 +1225,8 @@
 
     function formatMoney(amount, currencyCode) {
       const symbol = currencySymbols[currencyCode] || "$";
-      const formatted = Number(amount || 0).toLocaleString(undefined, {
+      const locale = state.locale || "en-US";
+      const formatted = Number(amount || 0).toLocaleString(locale, {
         minimumFractionDigits: currencyCode === "JPY" ? 0 : 2,
         maximumFractionDigits: currencyCode === "JPY" ? 0 : 2
       });
@@ -1243,6 +1256,7 @@
       document.getElementById("inv-date").value = state.date || "";
       document.getElementById("inv-due").value = state.due || "";
       document.getElementById("currency-select").value = state.currency || "USD";
+      document.getElementById("locale-select").value = state.locale || "en-US";
       document.getElementById("status-stamp").value = state.stamp || "none";
       document.getElementById("from-name").value = state.fromName || "";
       document.getElementById("from-details").value = state.fromDetails || "";
@@ -1432,6 +1446,7 @@
         "inv-date": "date",
         "inv-due": "due",
         "currency-select": "currency",
+        "locale-select": "locale",
         "status-stamp": "stamp",
         "from-name": "fromName",
         "from-details": "fromDetails",
