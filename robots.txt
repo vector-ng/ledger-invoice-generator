@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vector-ng.github.io/ledger-invoice-generator/sitemap.xml
