@@ -657,6 +657,7 @@
       white-space: pre-line;
     }
 
+    
     /* Utility / Evergreen SEO bar */
     .utility-meta-bar {
       margin-top: 24px;
@@ -975,103 +976,6 @@
       </div>
 
     </aside>
-
-    <!-- RIGHT: Live Document Preview -->
-    <main class="preview-pane" id="seo-section">
-      <div class="invoice-paper" id="invoice-sheet">
-
-        <!-- Status Rubber Stamp -->
-        <div class="rubber-stamp" id="paper-rubber-stamp">PAID</div>
-
-        <style>
-          /* SEO Section for Google */
-          #seo-paper {
-            text-align: left;
-            padding: 24px;
-            background: #FFFFFF;
-            border: 1px solid #D7DBD8;
-            border-radius: 0 0 8px 8px;
-            font-size: 14px;
-            color: #182733;
-            line-height: 1.6;
-          }
-          #seo-paper h1 {
-            font-size: 22px;
-            font-weight: 800;
-            color: #182733;
-            margin-bottom: 16px;
-            letter-spacing: -0.5px;
-          }
-          #seo-paper h2 {
-            font-size: 16px;
-            font-weight: 700;
-            color: #182733;
-            margin: 24px 0 12px;
-          }
-          #seo-paper p {
-            margin: 0 0 12px;
-            color: #5E6D77;
-          }
-          #seo-paper ul {
-            padding-left: 20px;
-            margin: 12px 0 16px;
-          }
-          #seo-paper li {
-            margin: 6px 0;
-            color: #5E6D77;
-          }
-          #seo-paper .feature-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px 16px;
-          }
-          #seo-paper .feature-item {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            color: #5E6D77;
-          }
-          #seo-paper .feature-check {
-            color: #1E6B4F;
-            font-weight: 700;
-          }
-          #seo-paper code {
-            background: #F4F6F5;
-            padding: 2px 6px;
-            border-radius: 3px;
-            font-family: 'JetBrains Mono', monospace;
-            color: #1E6B4F;
-          }
-        </style>
-
-        <div id="seo-paper">
-          <h1>Free Instant Invoice Generator</h1>
-          <p>Create professional invoices directly in your browser — no sign-up, no watermarks, no server required.</p>
-          
-          <h2>Features</h2>
-          <div class="feature-list">
-            <div class="feature-item"><span class="feature-check">✓</span>Live preview</div>
-            <div class="feature-item"><span class="feature-check">✓</span>PDF export via print</div>
-            <div class="feature-item"><span class="feature-check">✓</span>7 currencies</div>
-            <div class="feature-item"><span class="feature-check">✓</span>Tax / discount / balance</div>
-            <div class="feature-item"><span class="feature-check">✓</span>Rubber-stamp status</div>
-            <div class="feature-item"><span class="feature-check">✓</span>Auto-save in browser</div>
-          </div>
-
-          <h2>SEO Keywords</h2>
-          <ul>
-            <li>free invoice generator no sign up</li>
-            <li>online invoice creator PDF download</li>
-            <li>freelance invoice maker client side</li>
-            <li>invoice template without registration</li>
-          </ul>
-
-          <h2>Why Ledger?</h2>
-          <p>Freelancers, designers, developers, writers, consultants and small businesses use Ledger to generate invoices instantly. It runs entirely in the browser (single <code>index.html</code> file), so your data stays private and no account is ever required.</p>
-        </div>
-
-      </div>
-    </main>
 
     <!-- RIGHT: Live Document Preview -->
     <main class="preview-pane">
@@ -1533,5 +1437,34 @@
     // Start
     init();
   </script>
+
+  <!-- SEO Section for Search Engines - Hidden from editor & preview views -->
+  <div id="seo-paper">
+    <h1>Free Instant Invoice Generator</h1>
+    <p>Create professional invoices directly in your browser — no sign-up, no watermarks, no server required.</p>
+    
+    <h2>Features</h2>
+    <ul>
+      <li>Live preview of invoice</li>
+      <li>PDF export via print</li>
+      <li>7 currencies supported</li>
+      <li>Tax / discount / balance calculations</li>
+      <li>Rubber-stamp status (PAID/OVERDUE/DRAFT)</li>
+      <li>Auto-save in browser localStorage</li>
+    </ul>
+
+    <h2>SEO Keywords</h2>
+    <ul>
+      <li>free invoice generator no sign up</li>
+      <li>online invoice creator PDF download</li>
+      <li>freelance invoice maker client side</li>
+      <li>invoice template without registration</li>
+      <li>browser based invoice tool</li>
+      <li>no server invoice generator</li>
+    </ul>
+
+    <h2>Why Ledger?</h2>
+    <p>Freelancers, designers, developers, writers, consultants and small businesses use Ledger to generate invoices instantly. It runs entirely in the browser (single <code>index.html</code> file), so your data stays private and no account is ever required.</p>
+  </div>
 </body>
 </html>
